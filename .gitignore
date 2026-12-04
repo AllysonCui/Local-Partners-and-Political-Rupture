@@ -1,0 +1,23 @@
+# Orbis extracts and company-level data: licensed, not for redistribution
+raw_data/**
+!raw_data/**/
+!raw_data/other_countries/cpi_annual.csv
+*/processed/
+*_private*
+*.pkl
+*.dta
+*.tsv
+*.tsv.gz
+# results and the paper (rebuilt by master.do; the paper is not public)
+*/tables/
+*/figures/
+paper/
+# logs, run output, system and scratch files
+*/logs/
+master_script/master.log
+master_script/compare_draft15.txt
+._*
+.DS_Store
+__pycache__/
+*.pyc
+_to_delete/

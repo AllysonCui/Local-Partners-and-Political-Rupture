@@ -1,0 +1,14 @@
+{
+  "industry": {
+    "table": "dbo.Industry_classifications",
+    "id": "BvD_ID_number",
+    "nace": "NACE_Rev_2_Core_code_4_digits",
+    "sector": "BvD_major_sector"
+  },
+  "legal": {
+    "table": "dbo.Legal_info",
+    "id": "BvD_ID_number",
+    "incorporation": "Date_of_incorporation",
+    "date_format": "sql_date"
+  }
+}

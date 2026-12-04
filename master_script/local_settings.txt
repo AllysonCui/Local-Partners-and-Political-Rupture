@@ -1,0 +1,4 @@
+ORBIS_ARCHIVES	/Volumes/Elements/adhoc_orbis_historical
+ORBIS_UNPACKED	/Volumes/easystore/adhoc_orbis_historical
+SQL_CONTAINER	orbis_draft4
+SQL_DATABASE	Draft4Desc2021

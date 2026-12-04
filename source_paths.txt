@@ -1,0 +1,20 @@
+# Orbis Historical files read by this package, one line per file, tab separated:
+#   key   file in ORBIS_UNPACKED   archive in ORBIS_ARCHIVES
+# Both paths are relative to the folders set in master_script/master.do.
+# The unpacked file of an archive <folder>/<name> is stored as
+# <folder>/unpacked/<name>/<member>, with an .extraction.json beside it
+# (written by master_script/unpack_archives.py).
+# The extraction scripts read only the unpacked files.
+# sql_backup is restored once into SQL Server (see README.txt).
+links2021	Text Data (as of Dec. 2025)/Ownership-histo-Dec25-text/unpacked/Links_2021.rar/Links_2021.txt	Text Data (as of Dec. 2025)/Ownership-histo-Dec25-text/Links_2021.rar
+links2022	Text Data (as of Dec. 2025)/Ownership-histo-Dec25-text/unpacked/Links_2022.rar/Links_2022.txt	Text Data (as of Dec. 2025)/Ownership-histo-Dec25-text/Links_2022.rar
+links2023	Text Data (as of Dec. 2025)/Ownership-histo-Dec25-text/unpacked/Links_2023.rar/Links_2023.txt	Text Data (as of Dec. 2025)/Ownership-histo-Dec25-text/Links_2023.rar
+links2024	Text Data (as of Dec. 2025)/Ownership-histo-Dec25-text/unpacked/Links_2024.rar/Links_2024.txt	Text Data (as of Dec. 2025)/Ownership-histo-Dec25-text/Links_2024.rar
+entities2021	Entities 2019-2022/unpacked/Entities-dec2021.rar/Entities.txt	Entities 2019-2022/Entities-dec2021.rar
+entities2025	Text Data (as of Dec. 2025)/Ownership-histo-Dec25-text/unpacked/Entities.rar/Entities.txt	Text Data (as of Dec. 2025)/Ownership-histo-Dec25-text/Entities.rar
+key_financials	Text Data (as of Dec. 2025)/Financials-Global-format-incl-histo-for-industries-Dec25-text/Key-Financials/unpacked/Key_financials.part01.rar/Key_financials.txt	Text Data (as of Dec. 2025)/Financials-Global-format-incl-histo-for-industries-Dec25-text/Key-Financials/Key_financials.part01.rar
+industry_financials_usd	Text Data (as of Dec. 2025)/Financials-Global-format-incl-histo-for-industries-Dec25-text/Industry-Global/USD/unpacked/Industry-Global_financials_and_ratios-USD.part001.rar/Industry-Global_financials_and_ratios-USD.txt	Text Data (as of Dec. 2025)/Financials-Global-format-incl-histo-for-industries-Dec25-text/Industry-Global/USD/Industry-Global_financials_and_ratios-USD.part001.rar
+identifier_crosswalk	Text Data (as of Jun. 2022)/_Documentation/unpacked/BvDIDChanges_HDDec-Jun_20200622.zip/BvDIDChanges_HDDec-Jun_20200622.txt	Text Data (as of Jun. 2022)/_Documentation/BvDIDChanges_HDDec-Jun_20200622.zip
+identifier_crosswalk	Text Data (as of Jun. 2022)/_Documentation/unpacked/BvDIDChanges_HDJun-Dec_20210902.zip/BvDIDChanges_20210226.txt	Text Data (as of Jun. 2022)/_Documentation/BvDIDChanges_HDJun-Dec_20210902.zip
+identifier_crosswalk	Text Data (as of Jun. 2022)/_Documentation/unpacked/BvDIDChanges_HDJun_HDDec_20200415.zip/BvDIDChanges_20200415.txt	Text Data (as of Jun. 2022)/_Documentation/BvDIDChanges_HDJun_HDDec_20200415.zip
+sql_backup	SQL Data (as of Dec. 2021)/Descriptive-Data-Dec21-SQL/unpacked/DescriptiveData.part001.rar/DescriptiveData.bak	SQL Data (as of Dec. 2021)/Descriptive-Data-Dec21-SQL/DescriptiveData.part001.rar
